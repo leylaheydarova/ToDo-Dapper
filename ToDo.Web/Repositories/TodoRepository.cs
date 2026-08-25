@@ -9,7 +9,7 @@ namespace ToDo.Web.Repositories
         readonly string _connectionString;
         public TodoRepository(IConfiguration configuration)
         {
-            _connectionString = configuration["ConnectionStrings:Default"];
+            _connectionString = configuration["ConnectionStrings:Aiven"];
         }
         public bool Add(Todo todo)
         {
